@@ -1,0 +1,4 @@
+endpoint 570 surviving 60 paid 19 deleted paid 5 witness 8 goal 7
+verified loss at least 1 for any nonempty intersection; CacheInfo(hits=4292, misses=7041, maxsize=None, currsize=7041)
+endpoint 571 surviving 60 paid 26 deleted paid 6 witness 2 goal 0
+verified loss at least 2 for any nonempty intersection; CacheInfo(hits=368568, misses=158000, maxsize=None, currsize=158000)

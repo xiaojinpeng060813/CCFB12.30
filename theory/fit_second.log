@@ -1,0 +1,17 @@
+slots, untouched, traces, cost 109133 51 40453 44953
+slots, untouched, traces, cost 109145 40 40461 44960
+slots, untouched, traces, cost 109145 40 40461 44960
+slots, untouched, traces, cost 109157 40 40469 44956
+paired deletion counts 12 12
+through 0 states 1 branches 0
+through 100 states 2190 branches 29
+through 200 states 5688 branches 67
+through 300 states 8418 branches 112
+through 400 states 11166 branches 157
+through 500 states 13539 branches 193
+through 600 states 15702 branches 225
+through 700 states 17714 branches 268
+through 800 states 20585 branches 310
+through 900 states 24483 branches 368
+through 1000 states 27460 branches 415
+H beta kept paid gain matched 113684 4475 109725 4438 64256 44953

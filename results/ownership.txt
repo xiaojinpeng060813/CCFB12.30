@@ -1,0 +1,12 @@
+3x3 labelled graphs, all assignments 512 1650
+K44 all shore orders, (left,right,records):frequency [((4, 6, 6), 5), ((6, 4, 6), 5), ((6, 6, 9), 24), ((6, 6, 11), 36)]
+K44 XXXXYYYY (4, 4, 6, 4, 6)
+K44 YYYYXXXX (4, 4, 4, 6, 6)
+K44 XYXYXYXY (4, 4, 6, 6, 11)
+[3, 3, 15, 28] layer X (4, 2, 4, 2, 4)
+[3, 3, 15, 28] layer Y (4, 2, 4, 2, 2)
+[3, 3, 15, 28] degree (4, 2, 4, 2, 4)
+[3, 5, 6, 7, 7, 7, 7] layer X (13, 3, 18, 3, 18)
+[3, 5, 6, 7, 7, 7, 7] layer Y (13, 3, 13, 3, 3)
+[3, 5, 6, 7, 7, 7, 7] degree (13, 3, 13, 3, 3)
+PASS

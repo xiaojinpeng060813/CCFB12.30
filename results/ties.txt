@@ -1,0 +1,5 @@
+Degree classes {2: ['u1', 'u2', 'v3', 'v4'], 4: ['u3'], 3: ['u4', 'v1', 'v2'], 1: ['v5']}
+Total tie orders 144 distinct groupings (unordered endpoints) 1
+Record sets: Counter({(('u1', 'u3', ('v1', 'v2')), ('u2', 'u3', ('v1', 'v2')), ('u3', 'u4', ('v3', 'v4')), ('v1', 'v2', ('u1', 'u2'))): 144})
+Masks per order 512 tested 73728
+PASS

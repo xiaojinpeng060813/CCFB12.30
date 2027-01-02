@@ -1,0 +1,10 @@
+Matrix columns (one-based) 594 595
+Local tests, slots, nullity, omitted, live omitted, projected rank 34 60 26 12 10 4
+External balance slots, unresolved non-twin slots 25 568
+Unresolved after local and balance elimination 1
+Unresolved after local and balance elimination 0
+Missed support, rank of outside projection, L(J)-R 20 4 4
+Using independently certified R=44548, L(J) 44552
+J selected, untouched, traces, cost 109133 51 40453 44953
+J union support selected, untouched, traces, cost 109153 41 40469 44959
+J union twins selected, untouched, traces, cost 109157 40 40469 44956

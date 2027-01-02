@@ -1,0 +1,35 @@
+masks [3, 5, 6, 7, 7, 7] H U R 15 12 10 S [(3, 3), (3, 5), (3, 6), (3, 7), (4, 3), (4, 5), (4, 6), (4, 7), (5, 3), (5, 5), (5, 6), (5, 7)]
+pins [] lambda 0 Q Llo Lhi minL F (linear) 12 12 10 10 12
+best attainable linear final width, minimum initial cost 10 12
+pins [(3, 7)] lambda 0 Q Llo Lhi minL F (linear) 12 12 12 11 None
+best attainable linear final width, minimum initial cost 11 13
+pins [(4, 7)] lambda 0 Q Llo Lhi minL F (linear) 12 12 12 11 None
+best attainable linear final width, minimum initial cost 11 13
+pins [(0, 3)] lambda 0 Q Llo Lhi minL F (linear) 12 12 10 10 12
+best attainable linear final width, minimum initial cost 10 12
+pins [(0, 3), (3, 3), (4, 3), (5, 3)] lambda 1 Q Llo Lhi minL F (linear) 12 12 12 12 None
+best attainable linear final width, minimum initial cost 12 12
+pins [(1, 5), (3, 5), (4, 5), (5, 5)] lambda 1 Q Llo Lhi minL F (linear) 12 12 12 12 None
+best attainable linear final width, minimum initial cost 12 12
+pins [(2, 6), (3, 6), (4, 6), (5, 6)] lambda 1 Q Llo Lhi minL F (linear) 12 12 12 12 None
+best attainable linear final width, minimum initial cost 12 12
+support truncation (12, 11, 1, 1) (12, 10, 2, 0)
+masks [3, 5, 6, 7, 15, 15] H U R 17 12 11 S [(4, 3), (4, 5), (4, 6), (4, 7), (5, 3), (5, 5), (5, 6), (5, 7)]
+pins [] lambda 0 Q Llo Lhi minL F (linear) 12 12 12 11 13
+best attainable linear final width, minimum initial cost 11 13
+pins [(3, 7)] lambda 0 Q Llo Lhi minL F (linear) 12 12 12 11 14
+best attainable linear final width, minimum initial cost 11 14
+pins [(4, 7)] lambda 0 Q Llo Lhi minL F (linear) 12 12 12 12 None
+best attainable linear final width, minimum initial cost 12 12
+pins [(0, 3)] lambda 0 Q Llo Lhi minL F (linear) 12 12 12 11 13
+best attainable linear final width, minimum initial cost 11 13
+pins [(0, 3), (3, 3), (4, 3), (5, 3)] lambda 1 Q Llo Lhi minL F (linear) 12 12 12 12 None
+best attainable linear final width, minimum initial cost 12 12
+pins [(1, 5), (3, 5), (4, 5), (5, 5)] lambda 1 Q Llo Lhi minL F (linear) 12 12 12 12 None
+best attainable linear final width, minimum initial cost 12 12
+pins [(2, 6), (3, 6), (4, 6), (5, 6)] lambda 1 Q Llo Lhi minL F (linear) 12 12 12 12 None
+best attainable linear final width, minimum initial cost 12 12
+pins [(3, 7), (4, 7), (5, 7)] lambda 1 Q Llo Lhi minL F (linear) 12 12 12 12 None
+best attainable linear final width, minimum initial cost 12 12
+pins [(4, 15), (5, 15)] lambda 1 Q Llo Lhi minL F (linear) 12 12 12 11 13
+best attainable linear final width, minimum initial cost 11 13

@@ -1,0 +1,9 @@
+Delicious, independent SQLite aggregation.
+unique fullrow 437593
+unique u,b,t 437593
+unique u,b 104799
+unique u 1867
+unique b 69223
+events,edge_count,collapsed_surplus,multi_event_pairs 437593 104799 332794 87790
+MathOverflow time_min,time_max,cutoff,full_records,window_records,unique_pairs,collapsed_surplus 1254192988 1457262355 1376034608 506550 333216 164340 168876
+PASS

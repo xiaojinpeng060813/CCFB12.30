@@ -1,0 +1,33 @@
+H |F| |support| |K| |F-K| |K-F| missed 113684 109157 107754 109133 24 0 20
+K with two endpoints restored, symmetric difference vs F 0
+number of affected endpoints, K vs F 2
+restored none selected untouched distinct price missed 109133 51 40453 44953 20
+restored left selected untouched distinct price missed 109145 40 40461 44960 10
+restored right selected untouched distinct price missed 109145 40 40461 44960 10
+restored mandatory selected untouched distinct price missed 109153 41 40469 44959 0
+restored both selected untouched distinct price missed 109157 40 40469 44956 0
+checked slot IDs in the two orders
+61480 61479 593 0
+61475 61480 593 1
+61482 61489 593 1
+61493 61490 593 1
+61508 61491 593 0
+61509 61504 593 1
+61501 61505 593 1
+61497 61507 593 1
+61522 61515 593 1
+61524 61519 593 1
+61529 61520 593 1
+61527 61528 593 1
+61540 61539 594 0
+61535 61540 594 1
+61542 61549 594 1
+61553 61550 594 1
+61568 61551 594 0
+61569 61564 594 1
+61561 61565 594 1
+61557 61567 594 1
+61582 61575 594 1
+61584 61579 594 1
+61589 61580 594 1
+61587 61588 594 1

@@ -1,0 +1,6 @@
+Zero before 9 new closes [('fit', 'Y')]
+positive gaps only 29 gap recovered %, relative saving % 78.28207847295864 0.1088057218794379
+all 38, relative saving % 0.08099468991220019
+leave one whole input out, positive gaps, median gap recovered % 75.39682539682539 78.89908256880734
+leave one whole input out, positive gaps, median relative saving % 0.10625110678236231 0.11998628728145354
+PASS
